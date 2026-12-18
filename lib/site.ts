@@ -4,6 +4,7 @@ export const site = {
   city: "Charlottetown",
   region: "Prince Edward Island",
   email: "projects@macdaddydigital.ca",
+  facebook: "https://facebook.com/1540828635776102",
   url: "https://www.macdaddydigital.ca",
   description:
     "High-quality websites, brands, and digital experiences for small businesses, without the agency headaches. Professional websites starting at $799. Charlottetown, PEI.",

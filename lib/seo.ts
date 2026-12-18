@@ -193,6 +193,7 @@ export function businessGraph() {
         name: site.name,
         url: site.url,
         email: site.email,
+        sameAs: [site.facebook],
         logo: `${site.url}/icon.png`,
       },
       {
@@ -209,6 +210,7 @@ export function businessGraph() {
         name: site.name,
         url: site.url,
         email: site.email,
+        sameAs: [site.facebook],
         image: `${site.url}/og-logo.jpg`,
         description: site.description,
         founder: {

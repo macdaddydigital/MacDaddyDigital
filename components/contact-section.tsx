@@ -50,6 +50,16 @@ export function ContactSection({
               {site.email}
             </a>
           </p>
+          <p className="mt-3 text-sm text-faint">
+            <a
+              className="text-[#e8b84a] hover:text-[#f6e2ad]"
+              href={site.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Facebook
+            </a>
+          </p>
         </div>
         <ContactForm />
       </div>

@@ -25,6 +25,14 @@ export function SiteFooter() {
             <a className="hover:text-gold" href={`mailto:${site.email}`}>
               {site.email}
             </a>
+            <a
+              className="mt-2 block hover:text-gold"
+              href={site.facebook}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Facebook
+            </a>
             <span className="mt-1 block">
               {site.city}, {site.region}
             </span>
